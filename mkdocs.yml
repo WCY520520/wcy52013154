@@ -1,0 +1,43 @@
+site_name: wcy52013154 知识库
+site_url: https://wcy52013154.github.io  # 预留的线上地址
+
+theme:
+  name: material
+  features:
+    - navigation.tabs      # 开启顶部一级菜单
+    - navigation.top       # 开启返回顶部
+    - search.suggest       # 开启搜索建议
+
+# 扩展功能（支持代码高亮、数学公式等）
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+  - toc:
+      permalink: true
+
+# 核心网站目录框架设计
+nav:
+  - 首页: index.md
+  - 汽车底盘知识:
+    - 车辆动力学基础理论: chassis/dynamics_basics.md
+    - Simulink 底盘控制建模: chassis/simulink_modeling.md
+    - 线控转向与制动系统: chassis/x_by_wire.md
+  - 汽车自动驾驶知识:
+    - 自动驾驶 V 模型开发流程: autonomous/v_model_dev.md
+    - BEV 视觉感知理论: autonomous/bev_perception.md
+    - MPPI 规划控制算法推导: autonomous/mppi_control.md
+    - ROS2 (Nav2) 与传感器时间同步: autonomous/ros2_sensor_sync.md
+    - 自定义 Bag 转 nuScenes 数据集方案: autonomous/bag2nuscenes.md
+    - Isaac Sim 与 RViz2 联合仿真: autonomous/isaac_rviz2.md
+  - 人工智能知识:
+    - 深度学习视觉分割 (SAM3/PIDNet): ai/vision_segmentation.md
+    - 模型边缘端部署与 TensorRT 加速: ai/tensorrt_deploy.md
+    - 三维视觉与手部追踪 (MediaPipe): ai/mediapipe_3d.md
+  - 前沿技术探讨:
+    - OnSite 算法挑战赛技术演进: frontier/onsite_evolution.md
+    - 农机视觉识别与激光除草应用: frontier/agricultural_laser.md
+    - 具身智能与端到端自动驾驶: frontier/embodied_ai.md
